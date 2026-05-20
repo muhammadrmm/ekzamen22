@@ -207,11 +207,20 @@
   .mt-\[20px\] {
     margin-top: 20px;
   }
+  .mt-\[30px\] {
+    margin-top: 30px;
+  }
+  .mt-\[40px\] {
+    margin-top: 40px;
+  }
   .mt-\[50px\] {
     margin-top: 50px;
   }
   .mt-\[500px\] {
     margin-top: 500px;
+  }
+  .mb-\[10px\] {
+    margin-bottom: 10px;
   }
   .block {
     display: block;
@@ -224,6 +233,12 @@
   }
   .table {
     display: table;
+  }
+  .h-\[300px\] {
+    height: 300px;
+  }
+  .h-\[315px\] {
+    height: 315px;
   }
   .w-\[240px\] {
     width: 240px;
@@ -282,6 +297,9 @@
   .gap-\[20px\] {
     gap: 20px;
   }
+  .gap-\[25px\] {
+    gap: 25px;
+  }
   .gap-\[30px\] {
     gap: 30px;
   }
@@ -291,7 +309,14 @@
   .rounded-\[5px\] {
     border-radius: 5px;
   }
+  .rounded-\[10px\] {
+    border-radius: 10px;
+  }
   .border {
+    border-style: var(--tw-border-style);
+    border-width: 1px;
+  }
+  .border-\[1px\] {
     border-style: var(--tw-border-style);
     border-width: 1px;
   }
@@ -310,8 +335,14 @@
   .p-\[10px\] {
     padding: 10px;
   }
+  .p-\[20px\] {
+    padding: 20px;
+  }
   .pt-\[50px\] {
     padding-top: 50px;
+  }
+  .pb-\[10px\] {
+    padding-bottom: 10px;
   }
   .pb-\[50px\] {
     padding-bottom: 50px;
@@ -327,6 +358,10 @@
   }
   .text-\[40px\] {
     font-size: 40px;
+  }
+  .font-\[600\] {
+    --tw-font-weight: 600;
+    font-weight: 600;
   }
   .font-\[700\] {
     --tw-font-weight: 700;
@@ -409,6 +444,11 @@
   .lg\:w-\[509px\] {
     @media (width >= 64rem) {
       width: 509px;
+    }
+  }
+  .lg\:w-\[570px\] {
+    @media (width >= 64rem) {
+      width: 570px;
     }
   }
   .lg\:w-\[900px\] {

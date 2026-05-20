@@ -189,11 +189,17 @@
   .right-\[1px\] {
     right: 1px;
   }
+  .left-0 {
+    left: calc(var(--spacing) * 0);
+  }
   .left-\[100px\] {
     left: 100px;
   }
   .left-\[800px\] {
     left: 800px;
+  }
+  .left-\[1000px\] {
+    left: 1000px;
   }
   .left-\[1100px\] {
     left: 1100px;
@@ -273,6 +279,9 @@
   .w-\[440px\] {
     width: 440px;
   }
+  .w-\[452px\] {
+    width: 452px;
+  }
   .max-w-0 {
     max-width: calc(var(--spacing) * 0);
   }
@@ -329,6 +338,9 @@
   }
   .gap-\[70px\] {
     gap: 70px;
+  }
+  .gap-\[90px\] {
+    gap: 90px;
   }
   .rounded-3xl {
     border-radius: var(--radius-3xl);
@@ -461,6 +473,10 @@
   }
   .shadow-\[0px_0px_3px_gray\] {
     --tw-shadow: 0px 0px 3px var(--tw-shadow-color, gray);
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-\[1px_0px_3px_gray\] {
+    --tw-shadow: 1px 0px 3px var(--tw-shadow-color, gray);
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
   }
   .outline {
